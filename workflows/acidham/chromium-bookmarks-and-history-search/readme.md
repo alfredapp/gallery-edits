@@ -2,8 +2,10 @@
 
 Search browser history via the `bh` keyword and search bookmarks with `bm`.
 
-Type `&` between search terms to search for multiple entries. Example: `Car&Bike` matches entries with `Car or Bike rental` but *not* `Car driving school`.
+Multiple words are combined with the *Default Search Operator* from the Workflow’s configuration: `AND` (all words must match) or `OR` (any word may match). Use `&` (e.g. `car&travel`) or `|` (e.g. `car|travel`) to override it for a single search.
+
+Results are ranked by match quality, with entries matching all words and title matches shown first. Small typos in words of five or more letters are tolerated, so `githb` finds `GitHub`.
 
 ![Alfred search for bh](images/bh.png)
 
-Supported browsers include [Google Chrome](https://www.google.com/chrome/), [Chromium](https://www.chromium.org/chromium-projects/), [Brave](https://brave.com), [Opera](https://www.opera.com), [Sidekick](https://www.meetsidekick.com), [Vivaldi](https://vivaldi.com), [Edge](https://www.microsoft.com/en-us/edge?form=MA13FJ), [Arc](https://arc.net), [Dia](https://www.diabrowser.com/), [Thorium](https://thorium.rocks/), [Comet](https://www.perplexity.ai/comet), [Helium](https://helium.computer), and [Safari](https://www.apple.com/safari/).
+Supported browsers include [Google Chrome](https://www.google.com/chrome/), [Chromium](https://www.chromium.org/chromium-projects/), [Brave](https://brave.com), [Brave Origin](https://brave.com/origin/), [Opera](https://www.opera.com), [Sidekick](https://www.meetsidekick.com), [Vivaldi](https://vivaldi.com), [Edge](https://www.microsoft.com/en-us/edge?form=MA13FJ), [Arc](https://arc.net), [Dia](https://www.diabrowser.com/), [Thorium](https://thorium.rocks/), [Comet](https://www.perplexity.ai/comet), [Helium](https://helium.computer), [ChatGPT Atlas](https://chatgpt.com/atlas), and [Safari](https://www.apple.com/safari/).
