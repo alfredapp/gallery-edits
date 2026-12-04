@@ -6,9 +6,7 @@ Find and replace text via the Universal Action.
 
 ![Text to find](images/find.png)
 
-![Text to substitute](images/replace.png)
-
-![Text View of changed text](images/textview.png)
+![Text to review](images/review.png)
 
 Alternatively, find and replace text currently in the clipboard via the `fxr` keyword.
 
