@@ -13,6 +13,6 @@ History and bookmarks of all profiles of Chromium-based browsers are searched, i
 * <kbd>↩</kbd> Open bookmark.
 * <kbd>⌘</kbd><kbd>↩</kbd> Show bookmark options.
 
-Configure the [Hotkeys](https://www.alfredapp.com/help/workflows/triggers/hotkey/) to open the history or bookmarks search directly. Other workflows can open them with the [Call External Trigger](https://www.alfredapp.com/help/workflows/outputs/call-external-trigger/) object, using the trigger IDs `BrowserHistory` and `Bookmarks`.
+Configure the Hotkeys to open the history or bookmarks search directly.
 
 Supported browsers include [Google Chrome](https://www.google.com/chrome/), [Chromium](https://www.chromium.org/chromium-projects/), [Brave](https://brave.com), [Brave Origin](https://brave.com/origin/), [Opera](https://www.opera.com), [Sidekick](https://www.meetsidekick.com), [Vivaldi](https://vivaldi.com), [Edge](https://www.microsoft.com/en-us/edge?form=MA13FJ), [Arc](https://arc.net), [Dia](https://www.diabrowser.com/), [Thorium](https://thorium.rocks/), [Comet](https://www.perplexity.ai/comet), [Crest](https://crestbrowser.com), [Helium](https://helium.computer), [ChatGPT Atlas](https://chatgpt.com/atlas), and [Safari](https://www.apple.com/safari/).
